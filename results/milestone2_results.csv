@@ -1,0 +1,14 @@
+image,situation,difficulty,n_conf,s_conf,m_conf,notes_n,time_ms_n,time_ms_s,time_ms_m
+butterfly1.jpg,butterfly,easy,0.77,0.89,0.90,"clean box, full",51,78,167
+butterfly2.jpg,butterfly,easy,0.40,0.78,"0.70, 0.24","clean box, full",54,87,150
+butterfly3.jpg,butterfly,medium,0.36,0.24,0.77,"clean box, partial",36,64,195
+butterfly4.jpg,butterfly,easy,0.86,0.89,0.90,"clean box, one on butt",35,66,138
+butterfly5.jpg,butterfly,easy,0.83,0.92,0.93,"clean box, full",35,64,138
+crowd1.jpg,crowd,hard,0.68,0.77,0.70,"clean box, full",40,84,196
+crowd2.jpg,crowd,hard,"0.24, 0.14",0.57,"0.47, 0.42",two boxes - same figure,33,61,129
+desperation1.jpg,desperation,medium,0.79,0.82,0.64,"clean box, partial",36,79,165
+overlap1.jpg,screen,hard,0.36,"0.42, 0.20, 0.13, 0.18","0.46, 0.33",joined boxes,58,96,195
+rvh1.jpg,rvh stance,easy,0.77,0.75,0.63,"clean box, full",39,74,159
+slide1.jpg,goalie slide,easy,0.87,0.88,0.88,"clean box, full",45,73,158
+standup1.jpg,standup,easy,0.69,0.81,0.84,"clean box, full",60,108,255
+standup2.jpg,standup,easy,0.82,0.88,0.87,"clean box, full",44,66,134
