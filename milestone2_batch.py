@@ -2,11 +2,11 @@ from pathlib import Path
 from ultralytics import YOLO
 import cv2
 
-MODEL_NAME = "yolov8m.pt"   # step 4: change to yolov8s.pt / yolov8m.pt
-CONF_MIN = 0.10             # keep weak detections so we can see the goalie
+MODEL_NAME = "yolov8s.pt"
+CONF_MIN = 0.20
 
 INPUT_DIR = Path("images/m2")
-OUTPUT_DIR = Path("outputs") / Path(MODEL_NAME).stem   # outputs/yolov8n/
+OUTPUT_DIR = Path("outputs") / Path(MODEL_NAME).stem
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 model = YOLO(MODEL_NAME)

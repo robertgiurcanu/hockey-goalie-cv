@@ -1,0 +1,14 @@
+image,goalie_box,crease_visible,net_visible
+butterfly1.jpg,1,partial,partial
+butterfly2.jpg,3,yes,yes
+butterfly3.jpg,6,partial,yes
+butterfly4.jpg,2,yes,partial
+butterfly5.jpg,1,no,yes
+crowd1.jpg,4;6;8,partial,partial
+crowd2.jpg,6,yes,yes
+desperation1.jpg,3,yes,yes
+overlap1.jpg,4;6,partial,partial
+rvh1.jpg,1,partial,yes
+slide1.jpg,3,no,yes
+standup1.jpg,1,yes,yes
+standup2.jpg,1,no,partial
