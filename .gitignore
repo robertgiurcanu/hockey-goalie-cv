@@ -4,3 +4,8 @@ images/
 *.pt
 __pycache__/
 .DS_Store
+labelstudio_export/
+datasets/
+runs/
+videos/
+*.zip
